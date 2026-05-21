@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,DEL021,monitor,42,19.8,Proposed
+ACT0002,DEL028,monitor,26,8.5,Complete
+ACT0003,DEL022,monitor,23,18.0,Ready
+ACT0004,DEL017,escalate,32,18.5,Ready
+ACT0005,DEL003,escalate,32,13.9,In Review
+ACT0006,DEL031,monitor,35,7.8,Proposed
+ACT0007,DEL017,prioritize,22,11.1,In Review
+ACT0008,DEL025,escalate,39,19.2,Proposed
+ACT0009,DEL006,escalate,16,13.9,Ready
+ACT0010,DEL003,document,19,7.2,Proposed
+ACT0011,DEL005,prioritize,24,5.1,Ready
+ACT0012,DEL034,validate,14,8.5,Proposed
+ACT0013,DEL020,validate,3,11.6,Complete
+ACT0014,DEL021,validate,25,2.9,Complete
+ACT0015,DEL031,document,37,8.0,Complete
+ACT0016,DEL008,prioritize,5,16.8,Ready
+ACT0017,DEL013,automate,2,19.4,Complete
+ACT0018,DEL024,monitor,12,16.7,In Review
+ACT0019,DEL020,escalate,25,3.0,In Review
+ACT0020,DEL021,escalate,37,19.2,Ready
+ACT0021,DEL006,automate,39,5.1,Proposed
+ACT0022,DEL019,automate,40,10.9,Proposed
+ACT0023,DEL024,document,44,11.8,Ready
+ACT0024,DEL029,automate,43,9.5,Ready
+ACT0025,DEL010,document,4,12.2,Ready
+ACT0026,DEL016,prioritize,25,5.3,Proposed
+ACT0027,DEL028,automate,32,15.9,Proposed
+ACT0028,DEL032,validate,42,20.6,Ready
+ACT0029,DEL017,automate,29,20.9,Proposed
+ACT0030,DEL020,automate,33,20.7,In Review
+ACT0031,DEL017,prioritize,28,9.8,Proposed
+ACT0032,DEL005,monitor,5,3.4,Proposed
+ACT0033,DEL036,monitor,41,14.1,Proposed
+ACT0034,DEL002,document,28,10.5,Ready
+ACT0035,DEL002,escalate,34,2.7,Ready
+ACT0036,DEL022,prioritize,8,15.0,Ready
+ACT0037,DEL026,document,22,12.9,Complete
+ACT0038,DEL028,prioritize,25,10.7,Complete
+ACT0039,DEL029,monitor,28,13.4,Proposed
+ACT0040,DEL031,automate,28,4.0,Proposed
+ACT0041,DEL008,prioritize,43,7.4,Ready
+ACT0042,DEL015,validate,11,19.9,Complete
+ACT0043,DEL029,validate,23,16.4,Proposed
+ACT0044,DEL023,escalate,2,3.5,Ready
+ACT0045,DEL011,document,6,19.6,Complete
+ACT0046,DEL016,monitor,20,4.4,Complete
+ACT0047,DEL035,automate,3,5.7,Proposed
+ACT0048,DEL027,escalate,22,9.6,In Review
+ACT0049,DEL005,validate,24,15.6,Complete
+ACT0050,DEL011,escalate,25,14.3,Complete
+ACT0051,DEL017,document,19,13.9,Ready
+ACT0052,DEL009,prioritize,3,16.2,Proposed
+ACT0053,DEL017,automate,42,3.2,Complete
+ACT0054,DEL022,prioritize,31,23.2,Ready
+ACT0055,DEL007,automate,3,20.9,Proposed
+ACT0056,DEL027,prioritize,42,21.7,Ready
+ACT0057,DEL021,monitor,42,20.1,Ready
+ACT0058,DEL034,validate,40,17.2,Proposed
+ACT0059,DEL006,validate,32,19.6,Complete
+ACT0060,DEL009,validate,37,5.0,Ready
+ACT0061,DEL017,validate,26,9.2,Ready
+ACT0062,DEL007,escalate,3,23.6,Ready
+ACT0063,DEL007,monitor,21,6.9,In Review
+ACT0064,DEL013,escalate,28,7.2,Ready
+ACT0065,DEL022,prioritize,25,21.8,Proposed
+ACT0066,DEL025,document,40,19.4,Complete
+ACT0067,DEL031,escalate,34,4.2,Ready
+ACT0068,DEL009,validate,13,18.1,Proposed
+ACT0069,DEL036,prioritize,17,9.0,In Review
+ACT0070,DEL028,validate,12,18.1,Ready
+ACT0071,DEL029,document,26,17.5,Ready
+ACT0072,DEL027,escalate,13,11.7,Proposed
+ACT0073,DEL006,prioritize,7,5.0,In Review
+ACT0074,DEL030,document,11,19.9,In Review
+ACT0075,DEL029,document,31,7.3,Complete
+ACT0076,DEL034,monitor,28,19.8,Complete
+ACT0077,DEL032,monitor,25,17.8,Proposed
+ACT0078,DEL029,monitor,24,3.7,Proposed
+ACT0079,DEL013,escalate,5,11.6,Proposed
+ACT0080,DEL014,validate,38,2.9,Proposed
+ACT0081,DEL015,automate,18,23.3,In Review
+ACT0082,DEL010,prioritize,39,8.3,Complete
+ACT0083,DEL015,monitor,16,18.4,Proposed
+ACT0084,DEL022,monitor,40,12.5,Proposed
+ACT0085,DEL003,automate,32,5.8,Complete
+ACT0086,DEL020,validate,18,8.6,Complete
+ACT0087,DEL029,validate,22,4.5,Ready
+ACT0088,DEL002,automate,28,19.5,In Review
+ACT0089,DEL034,monitor,18,12.2,Proposed
+ACT0090,DEL019,document,11,19.7,Complete
+ACT0091,DEL006,document,25,14.3,Proposed
+ACT0092,DEL015,document,12,23.9,Complete
+ACT0093,DEL004,document,15,19.3,In Review
+ACT0094,DEL010,automate,40,12.8,Ready
+ACT0095,DEL026,validate,37,23.2,In Review
+ACT0096,DEL027,escalate,9,7.0,Complete
+ACT0097,DEL026,document,21,10.3,Complete
+ACT0098,DEL020,validate,13,21.0,Proposed
+ACT0099,DEL006,escalate,36,19.6,In Review
+ACT0100,DEL003,monitor,8,22.9,Ready
+ACT0101,DEL020,monitor,34,6.2,In Review
+ACT0102,DEL019,document,40,8.3,Proposed
+ACT0103,DEL006,document,33,19.1,Proposed
+ACT0104,DEL031,prioritize,32,23.4,Proposed
+ACT0105,DEL002,document,8,18.0,In Review
+ACT0106,DEL030,prioritize,34,23.2,Ready
+ACT0107,DEL026,validate,6,14.0,Complete
+ACT0108,DEL009,automate,5,8.8,Complete
+ACT0109,DEL009,monitor,27,6.2,Proposed
+ACT0110,DEL012,validate,15,21.5,Complete
+ACT0111,DEL005,monitor,28,23.7,Proposed
+ACT0112,DEL004,prioritize,11,23.7,Ready
+ACT0113,DEL002,monitor,40,23.7,In Review
+ACT0114,DEL013,automate,36,3.2,Ready
+ACT0115,DEL016,monitor,8,17.8,Ready
+ACT0116,DEL013,escalate,43,6.6,Complete
+ACT0117,DEL014,automate,17,22.8,Proposed
+ACT0118,DEL019,monitor,20,11.0,Ready
+ACT0119,DEL008,escalate,17,20.3,Complete
+ACT0120,DEL031,prioritize,34,12.7,In Review
+ACT0121,DEL005,automate,30,19.5,In Review
+ACT0122,DEL030,document,38,8.8,In Review
+ACT0123,DEL019,escalate,42,2.3,In Review
+ACT0124,DEL003,escalate,34,15.9,Proposed
+ACT0125,DEL008,validate,7,18.5,Ready
+ACT0126,DEL009,automate,22,14.0,Complete
+ACT0127,DEL020,validate,12,14.1,Complete
+ACT0128,DEL007,validate,41,19.4,Complete
+ACT0129,DEL009,prioritize,7,7.8,Complete
+ACT0130,DEL027,automate,24,5.4,Complete
+ACT0131,DEL017,validate,30,21.5,Complete
+ACT0132,DEL013,escalate,7,20.8,In Review
+ACT0133,DEL033,monitor,8,9.2,Ready
+ACT0134,DEL011,automate,37,13.7,Proposed
+ACT0135,DEL006,monitor,12,16.9,Proposed
+ACT0136,DEL015,document,10,22.1,Proposed
+ACT0137,DEL003,monitor,36,19.8,Ready
+ACT0138,DEL025,prioritize,37,16.7,Complete
+ACT0139,DEL032,escalate,29,15.5,Complete
+ACT0140,DEL036,monitor,4,17.2,Proposed
+ACT0141,DEL026,escalate,5,18.4,Ready
+ACT0142,DEL027,document,42,11.6,Ready
+ACT0143,DEL022,monitor,24,10.0,In Review
+ACT0144,DEL005,monitor,22,23.5,In Review
+ACT0145,DEL022,monitor,12,15.1,Ready
+ACT0146,DEL024,document,43,8.0,Complete
+ACT0147,DEL034,prioritize,5,11.2,Ready
+ACT0148,DEL025,automate,36,15.3,Proposed
+ACT0149,DEL024,validate,6,20.6,Ready
+ACT0150,DEL016,document,24,18.3,Ready
+ACT0151,DEL027,monitor,17,19.2,In Review
+ACT0152,DEL035,document,27,12.3,Ready
+ACT0153,DEL009,monitor,21,12.7,Complete
+ACT0154,DEL015,validate,35,17.8,In Review
+ACT0155,DEL028,document,28,16.2,Proposed
+ACT0156,DEL031,monitor,27,14.9,Complete
+ACT0157,DEL008,monitor,36,7.5,Proposed
+ACT0158,DEL025,escalate,24,7.9,Complete
+ACT0159,DEL007,document,16,15.2,Proposed
+ACT0160,DEL028,monitor,43,8.1,Proposed
+ACT0161,DEL032,escalate,36,15.3,In Review
+ACT0162,DEL031,document,27,11.2,Ready
+ACT0163,DEL020,document,26,2.1,Ready
+ACT0164,DEL029,document,26,21.0,Proposed
+ACT0165,DEL021,escalate,4,22.8,Complete
+ACT0166,DEL002,validate,29,10.6,Complete
+ACT0167,DEL024,escalate,37,12.9,Ready
+ACT0168,DEL014,escalate,17,14.3,Proposed
+ACT0169,DEL021,escalate,9,11.6,Complete
+ACT0170,DEL024,monitor,36,3.3,Complete
+ACT0171,DEL018,monitor,13,21.2,Ready
+ACT0172,DEL021,validate,35,10.8,Proposed
+ACT0173,DEL005,prioritize,15,11.2,Ready
+ACT0174,DEL036,document,19,14.6,Ready
+ACT0175,DEL001,document,35,18.4,Ready
+ACT0176,DEL036,escalate,20,10.9,In Review
+ACT0177,DEL014,automate,15,12.4,Complete
+ACT0178,DEL025,monitor,44,14.0,Ready
+ACT0179,DEL022,monitor,37,17.1,Ready
+ACT0180,DEL014,prioritize,8,7.8,Complete
+ACT0181,DEL004,document,14,9.5,Proposed
+ACT0182,DEL028,document,27,6.2,Proposed
+ACT0183,DEL010,document,39,21.2,Ready
+ACT0184,DEL003,escalate,31,9.4,In Review
+ACT0185,DEL019,validate,32,12.3,Proposed
+ACT0186,DEL024,automate,20,7.7,In Review
+ACT0187,DEL009,validate,8,9.4,In Review
+ACT0188,DEL017,validate,25,17.9,Complete
+ACT0189,DEL030,document,36,20.3,In Review
+ACT0190,DEL013,automate,29,18.2,In Review
+ACT0191,DEL008,escalate,4,10.1,Ready
+ACT0192,DEL034,monitor,17,15.2,Ready
+ACT0193,DEL036,automate,30,6.9,Proposed
+ACT0194,DEL031,validate,16,15.6,Proposed
+ACT0195,DEL020,monitor,10,17.3,Ready
+ACT0196,DEL024,prioritize,6,7.3,Proposed
+ACT0197,DEL002,escalate,6,8.4,In Review
+ACT0198,DEL014,validate,9,7.3,Ready
+ACT0199,DEL003,validate,4,12.1,In Review
+ACT0200,DEL021,escalate,13,8.2,Ready
+ACT0201,DEL007,prioritize,29,22.2,Complete
+ACT0202,DEL031,prioritize,31,22.9,In Review
+ACT0203,DEL022,automate,36,5.4,Complete
+ACT0204,DEL017,validate,10,6.9,Complete
+ACT0205,DEL026,validate,14,18.9,Proposed
+ACT0206,DEL005,monitor,18,4.1,Complete
+ACT0207,DEL030,prioritize,30,23.1,Complete
+ACT0208,DEL016,automate,35,6.8,Proposed
+ACT0209,DEL011,escalate,40,3.4,In Review
+ACT0210,DEL012,document,24,17.0,Complete
+ACT0211,DEL018,monitor,27,7.5,Ready
+ACT0212,DEL025,escalate,39,15.2,Complete
+ACT0213,DEL034,validate,15,22.5,Ready
+ACT0214,DEL026,monitor,40,4.6,Proposed
+ACT0215,DEL011,escalate,4,5.2,In Review
+ACT0216,DEL021,escalate,4,18.5,Ready
+ACT0217,DEL015,validate,35,22.8,Proposed
+ACT0218,DEL033,escalate,33,20.8,Ready
+ACT0219,DEL005,automate,7,9.7,Complete
+ACT0220,DEL021,validate,8,7.0,Ready
