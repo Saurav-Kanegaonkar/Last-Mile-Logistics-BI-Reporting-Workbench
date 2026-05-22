@@ -1,0 +1,181 @@
+request_id,opened_date,request_type,stakeholder_team,priority,status,age_days,linked_report,summary
+REQ001,2026-04-01,Ad hoc analysis,Marketing,Medium,Closed,8,Delivery Promise Scorecard,Add market filter to recurring report
+REQ002,2026-03-27,Access request,IT,Medium,In progress,57,Self Service Logistics Metrics,Add failed attempt drilldown
+REQ003,2026-03-18,Metric definition,Operations,Low,Backlog,66,Carrier Cost and SLA Review,Investigate refresh delay
+REQ004,2026-03-29,New visual,IT,High,Closed,9,Customer Delivery Experience,Add failed attempt drilldown
+REQ005,2026-03-14,Ad hoc analysis,Sales,Medium,In progress,70,Self Service Logistics Metrics,Clarify exception denominator
+REQ006,2026-05-06,Data issue,Transportation,Critical,Closed,4,Customer Delivery Experience,Clarify exception denominator
+REQ007,2026-03-30,Metric definition,Transportation,Critical,Closed,12,Self Service Logistics Metrics,Add market filter to recurring report
+REQ008,2026-05-01,Metric definition,Operations,Medium,Closed,11,Customer Delivery Experience,Add failed attempt drilldown
+REQ009,2026-03-04,Metric definition,IT,Critical,Closed,10,Customer Delivery Experience,Add failed attempt drilldown
+REQ010,2026-04-13,Ad hoc analysis,Marketing,Low,Closed,5,Delivery Mode Mix,Investigate refresh delay
+REQ011,2026-03-14,Access request,IT,Medium,In progress,70,Self Service Logistics Metrics,Validate cost allocation variance
+REQ012,2026-05-18,New visual,IT,High,Closed,13,Customer Delivery Experience,Clarify exception denominator
+REQ013,2026-04-02,Ad hoc analysis,Transportation,Low,In progress,51,Delivery Promise Scorecard,Document self service metric
+REQ014,2026-03-05,Access request,IT,Medium,Closed,5,Self Service Logistics Metrics,Validate cost allocation variance
+REQ015,2026-05-05,Metric definition,Marketing,High,Closed,3,Exception Control Tower,Add failed attempt drilldown
+REQ016,2026-03-20,Access request,Transportation,High,Closed,5,Fulfillment Node Health,Investigate refresh delay
+REQ017,2026-05-20,Access request,Operations,High,Closed,14,Delivery Mode Mix,Validate cost allocation variance
+REQ018,2026-04-30,New visual,Finance,Low,Closed,14,Exception Control Tower,Add market filter to recurring report
+REQ019,2026-03-01,Ad hoc analysis,Transportation,High,Closed,4,Self Service Logistics Metrics,Validate cost allocation variance
+REQ020,2026-03-18,Metric definition,Operations,Medium,In progress,66,Customer Delivery Experience,Document self service metric
+REQ021,2026-03-06,New visual,Finance,High,In progress,78,Fulfillment Node Health,Add failed attempt drilldown
+REQ022,2026-04-29,Refresh investigation,Marketing,Low,In progress,24,Fulfillment Node Health,Document self service metric
+REQ023,2026-05-13,Data issue,IT,Low,Closed,7,Self Service Logistics Metrics,Clarify exception denominator
+REQ024,2026-04-13,Metric definition,Operations,Low,Closed,10,Exception Control Tower,Add market filter to recurring report
+REQ025,2026-05-04,Metric definition,IT,High,In progress,19,Customer Delivery Experience,Add market filter to recurring report
+REQ026,2026-03-22,Metric definition,Marketing,Medium,Closed,13,Customer Delivery Experience,Document self service metric
+REQ027,2026-03-17,Refresh investigation,Marketing,Medium,Closed,8,Delivery Mode Mix,Document self service metric
+REQ028,2026-05-22,Metric definition,IT,Medium,Backlog,1,Fulfillment Node Health,Add market filter to recurring report
+REQ029,2026-03-11,Ad hoc analysis,Operations,Medium,Closed,10,Fulfillment Node Health,Investigate refresh delay
+REQ030,2026-05-09,Ad hoc analysis,Marketing,Critical,Closed,11,Delivery Promise Scorecard,Add market filter to recurring report
+REQ031,2026-03-03,Access request,Sales,High,Closed,6,Delivery Mode Mix,Clarify exception denominator
+REQ032,2026-04-17,Access request,Transportation,High,Closed,11,Customer Delivery Experience,Document self service metric
+REQ033,2026-05-09,Metric definition,Sales,High,Closed,3,Fulfillment Node Health,Add failed attempt drilldown
+REQ034,2026-04-19,Data issue,Transportation,Medium,Backlog,34,Exception Control Tower,Document self service metric
+REQ035,2026-04-30,Access request,Marketing,High,In progress,23,Carrier Cost and SLA Review,Add failed attempt drilldown
+REQ036,2026-03-20,New visual,Transportation,Low,Closed,14,Market Launch Readiness,Document self service metric
+REQ037,2026-05-06,Refresh investigation,Operations,High,In progress,17,Fulfillment Node Health,Document self service metric
+REQ038,2026-04-07,Metric definition,Sales,Low,Closed,2,Market Launch Readiness,Investigate refresh delay
+REQ039,2026-05-16,Refresh investigation,Marketing,High,Closed,1,Fulfillment Node Health,Add market filter to recurring report
+REQ040,2026-04-02,Metric definition,Finance,High,In progress,51,Fulfillment Node Health,Document self service metric
+REQ041,2026-04-05,New visual,Transportation,Medium,Closed,10,Exception Control Tower,Add market filter to recurring report
+REQ042,2026-03-31,Access request,Marketing,High,Closed,2,Fulfillment Node Health,Document self service metric
+REQ043,2026-05-14,Access request,Finance,Medium,In progress,9,Customer Delivery Experience,Document self service metric
+REQ044,2026-03-30,Access request,Operations,Medium,Closed,12,Delivery Promise Scorecard,Investigate refresh delay
+REQ045,2026-03-14,Refresh investigation,Transportation,Medium,Closed,5,Fulfillment Node Health,Investigate refresh delay
+REQ046,2026-05-22,Ad hoc analysis,Marketing,High,Backlog,1,Market Launch Readiness,Add market filter to recurring report
+REQ047,2026-04-25,Metric definition,IT,High,Closed,4,Carrier Cost and SLA Review,Add market filter to recurring report
+REQ048,2026-05-03,Ad hoc analysis,Operations,Low,Closed,7,Exception Control Tower,Clarify exception denominator
+REQ049,2026-04-26,Metric definition,Sales,Medium,In progress,27,Exception Control Tower,Add market filter to recurring report
+REQ050,2026-05-04,Refresh investigation,Sales,Low,In progress,19,Exception Control Tower,Validate cost allocation variance
+REQ051,2026-03-31,Metric definition,Marketing,Medium,Closed,1,Self Service Logistics Metrics,Clarify exception denominator
+REQ052,2026-04-25,Data issue,Transportation,High,Closed,7,Carrier Cost and SLA Review,Investigate refresh delay
+REQ053,2026-05-17,Refresh investigation,Operations,Critical,Closed,1,Self Service Logistics Metrics,Validate cost allocation variance
+REQ054,2026-05-14,Refresh investigation,Operations,Medium,Closed,9,Fulfillment Node Health,Clarify exception denominator
+REQ055,2026-05-16,Metric definition,Sales,High,Closed,1,Market Launch Readiness,Investigate refresh delay
+REQ056,2026-03-13,Access request,Operations,High,In progress,71,Delivery Promise Scorecard,Add failed attempt drilldown
+REQ057,2026-03-30,Refresh investigation,Operations,Critical,Closed,10,Delivery Promise Scorecard,Investigate refresh delay
+REQ058,2026-04-24,New visual,Finance,Medium,Closed,10,Customer Delivery Experience,Add market filter to recurring report
+REQ059,2026-05-14,Ad hoc analysis,IT,Medium,In progress,9,Exception Control Tower,Add failed attempt drilldown
+REQ060,2026-05-21,Refresh investigation,IT,Medium,Closed,9,Delivery Mode Mix,Investigate refresh delay
+REQ061,2026-05-06,Refresh investigation,Transportation,Low,Closed,8,Fulfillment Node Health,Document self service metric
+REQ062,2026-04-19,Metric definition,Transportation,Low,Closed,9,Market Launch Readiness,Add failed attempt drilldown
+REQ063,2026-04-18,Data issue,Marketing,High,Closed,9,Carrier Cost and SLA Review,Validate cost allocation variance
+REQ064,2026-03-18,New visual,Finance,High,Closed,7,Delivery Promise Scorecard,Investigate refresh delay
+REQ065,2026-03-30,Ad hoc analysis,Marketing,High,In progress,54,Fulfillment Node Health,Add failed attempt drilldown
+REQ066,2026-03-10,Refresh investigation,Operations,Medium,Closed,1,Carrier Cost and SLA Review,Document self service metric
+REQ067,2026-03-19,Ad hoc analysis,IT,Medium,Closed,9,Self Service Logistics Metrics,Add market filter to recurring report
+REQ068,2026-05-08,Refresh investigation,Operations,High,Backlog,15,Exception Control Tower,Clarify exception denominator
+REQ069,2026-04-08,Data issue,Transportation,Low,Closed,3,Delivery Promise Scorecard,Add market filter to recurring report
+REQ070,2026-04-30,Ad hoc analysis,Marketing,Medium,Backlog,23,Market Launch Readiness,Validate cost allocation variance
+REQ071,2026-04-05,Refresh investigation,Operations,Medium,Closed,8,Carrier Cost and SLA Review,Add market filter to recurring report
+REQ072,2026-05-06,Refresh investigation,IT,Medium,In progress,17,Delivery Mode Mix,Add market filter to recurring report
+REQ073,2026-05-04,Metric definition,Operations,Medium,In progress,19,Carrier Cost and SLA Review,Clarify exception denominator
+REQ074,2026-03-09,Access request,Sales,Medium,Closed,5,Market Launch Readiness,Add market filter to recurring report
+REQ075,2026-04-15,New visual,Transportation,Critical,Backlog,38,Market Launch Readiness,Validate cost allocation variance
+REQ076,2026-03-22,New visual,Transportation,Low,Backlog,62,Market Launch Readiness,Document self service metric
+REQ077,2026-04-14,Access request,Transportation,High,Closed,3,Delivery Promise Scorecard,Validate cost allocation variance
+REQ078,2026-04-24,Metric definition,Marketing,Medium,Closed,12,Market Launch Readiness,Validate cost allocation variance
+REQ079,2026-04-28,Metric definition,Transportation,Medium,Closed,2,Delivery Promise Scorecard,Clarify exception denominator
+REQ080,2026-05-04,New visual,Sales,Low,Closed,12,Fulfillment Node Health,Investigate refresh delay
+REQ081,2026-03-10,Ad hoc analysis,Transportation,Medium,Closed,11,Delivery Promise Scorecard,Validate cost allocation variance
+REQ082,2026-03-22,Data issue,Transportation,Medium,Closed,1,Customer Delivery Experience,Add market filter to recurring report
+REQ083,2026-05-16,Data issue,Transportation,Medium,Closed,13,Self Service Logistics Metrics,Validate cost allocation variance
+REQ084,2026-03-28,New visual,Operations,Medium,Backlog,56,Exception Control Tower,Add market filter to recurring report
+REQ085,2026-03-24,Data issue,Sales,High,Closed,10,Fulfillment Node Health,Clarify exception denominator
+REQ086,2026-03-27,Refresh investigation,Transportation,High,Closed,9,Self Service Logistics Metrics,Add failed attempt drilldown
+REQ087,2026-03-19,Ad hoc analysis,Sales,Low,Closed,9,Customer Delivery Experience,Add market filter to recurring report
+REQ088,2026-04-02,Data issue,Marketing,Medium,Closed,1,Fulfillment Node Health,Investigate refresh delay
+REQ089,2026-05-18,Ad hoc analysis,IT,Low,In progress,5,Fulfillment Node Health,Add failed attempt drilldown
+REQ090,2026-04-20,Data issue,Sales,High,In progress,33,Carrier Cost and SLA Review,Document self service metric
+REQ091,2026-04-05,New visual,Transportation,Medium,In progress,48,Delivery Mode Mix,Validate cost allocation variance
+REQ092,2026-03-01,New visual,IT,Medium,Closed,1,Customer Delivery Experience,Document self service metric
+REQ093,2026-03-04,New visual,Transportation,Low,Closed,7,Fulfillment Node Health,Add market filter to recurring report
+REQ094,2026-03-30,Refresh investigation,IT,High,Closed,14,Market Launch Readiness,Add failed attempt drilldown
+REQ095,2026-04-03,Data issue,Sales,Low,In progress,50,Exception Control Tower,Investigate refresh delay
+REQ096,2026-03-11,New visual,Marketing,Medium,Closed,1,Carrier Cost and SLA Review,Document self service metric
+REQ097,2026-05-14,Metric definition,Finance,Medium,Closed,7,Market Launch Readiness,Validate cost allocation variance
+REQ098,2026-05-07,Metric definition,IT,Medium,Closed,9,Customer Delivery Experience,Clarify exception denominator
+REQ099,2026-05-15,New visual,Operations,High,In progress,8,Delivery Promise Scorecard,Document self service metric
+REQ100,2026-03-20,Metric definition,Marketing,Critical,Closed,13,Self Service Logistics Metrics,Add market filter to recurring report
+REQ101,2026-05-21,New visual,IT,High,In progress,2,Customer Delivery Experience,Investigate refresh delay
+REQ102,2026-03-21,New visual,IT,High,Closed,11,Fulfillment Node Health,Investigate refresh delay
+REQ103,2026-04-20,Metric definition,Sales,High,Backlog,33,Exception Control Tower,Add market filter to recurring report
+REQ104,2026-03-07,Refresh investigation,Marketing,High,Closed,6,Self Service Logistics Metrics,Validate cost allocation variance
+REQ105,2026-03-06,New visual,Operations,Critical,Closed,14,Customer Delivery Experience,Add failed attempt drilldown
+REQ106,2026-03-15,Access request,IT,High,Backlog,69,Market Launch Readiness,Clarify exception denominator
+REQ107,2026-04-15,Access request,IT,Low,Closed,13,Exception Control Tower,Add failed attempt drilldown
+REQ108,2026-05-09,Metric definition,Transportation,Medium,Closed,3,Self Service Logistics Metrics,Validate cost allocation variance
+REQ109,2026-03-01,Data issue,Sales,High,Backlog,83,Carrier Cost and SLA Review,Add failed attempt drilldown
+REQ110,2026-03-21,New visual,Marketing,High,In progress,63,Fulfillment Node Health,Investigate refresh delay
+REQ111,2026-03-07,Refresh investigation,Sales,Medium,Closed,7,Market Launch Readiness,Document self service metric
+REQ112,2026-05-18,Ad hoc analysis,Sales,Low,Closed,11,Fulfillment Node Health,Add market filter to recurring report
+REQ113,2026-04-20,Data issue,Sales,Medium,Closed,4,Customer Delivery Experience,Document self service metric
+REQ114,2026-05-04,Data issue,IT,High,Closed,10,Carrier Cost and SLA Review,Validate cost allocation variance
+REQ115,2026-05-05,Ad hoc analysis,Operations,High,Backlog,18,Market Launch Readiness,Add failed attempt drilldown
+REQ116,2026-05-02,Data issue,Sales,Medium,In progress,21,Exception Control Tower,Add market filter to recurring report
+REQ117,2026-03-08,New visual,Sales,High,Closed,9,Fulfillment Node Health,Investigate refresh delay
+REQ118,2026-03-12,Metric definition,Operations,High,Backlog,72,Exception Control Tower,Document self service metric
+REQ119,2026-05-15,Ad hoc analysis,Marketing,High,Closed,3,Customer Delivery Experience,Validate cost allocation variance
+REQ120,2026-04-17,Data issue,Operations,Low,Closed,13,Delivery Promise Scorecard,Investigate refresh delay
+REQ121,2026-05-17,Data issue,Finance,Medium,Closed,12,Fulfillment Node Health,Validate cost allocation variance
+REQ122,2026-04-26,Ad hoc analysis,Sales,Medium,Closed,2,Fulfillment Node Health,Investigate refresh delay
+REQ123,2026-04-28,New visual,Finance,Low,Backlog,25,Market Launch Readiness,Investigate refresh delay
+REQ124,2026-03-24,Refresh investigation,Operations,Medium,Closed,8,Delivery Promise Scorecard,Validate cost allocation variance
+REQ125,2026-05-22,Data issue,Finance,Medium,Backlog,1,Carrier Cost and SLA Review,Add failed attempt drilldown
+REQ126,2026-03-25,Metric definition,Operations,Low,In progress,59,Market Launch Readiness,Investigate refresh delay
+REQ127,2026-03-23,Data issue,Operations,Low,Closed,10,Delivery Promise Scorecard,Add market filter to recurring report
+REQ128,2026-05-08,Data issue,IT,Medium,Closed,12,Exception Control Tower,Document self service metric
+REQ129,2026-03-10,Ad hoc analysis,Marketing,Critical,Closed,10,Delivery Mode Mix,Add market filter to recurring report
+REQ130,2026-03-14,Metric definition,Marketing,High,Closed,9,Self Service Logistics Metrics,Add market filter to recurring report
+REQ131,2026-03-11,Metric definition,Transportation,Medium,In progress,73,Exception Control Tower,Clarify exception denominator
+REQ132,2026-03-22,Refresh investigation,Marketing,High,Closed,6,Fulfillment Node Health,Add failed attempt drilldown
+REQ133,2026-04-13,Metric definition,Sales,Low,Closed,9,Self Service Logistics Metrics,Add failed attempt drilldown
+REQ134,2026-03-14,Refresh investigation,Marketing,Medium,In progress,70,Self Service Logistics Metrics,Document self service metric
+REQ135,2026-03-23,Metric definition,Operations,Medium,Closed,6,Delivery Mode Mix,Investigate refresh delay
+REQ136,2026-03-01,Ad hoc analysis,Finance,Critical,In progress,83,Market Launch Readiness,Add market filter to recurring report
+REQ137,2026-03-27,New visual,Operations,Medium,Backlog,57,Self Service Logistics Metrics,Validate cost allocation variance
+REQ138,2026-04-26,Metric definition,IT,Low,Closed,4,Carrier Cost and SLA Review,Add market filter to recurring report
+REQ139,2026-03-31,Metric definition,IT,Medium,Closed,14,Delivery Promise Scorecard,Validate cost allocation variance
+REQ140,2026-03-03,Data issue,Sales,Medium,Closed,10,Market Launch Readiness,Document self service metric
+REQ141,2026-05-16,New visual,Transportation,Low,In progress,7,Customer Delivery Experience,Document self service metric
+REQ142,2026-03-06,Data issue,Transportation,Medium,Closed,14,Carrier Cost and SLA Review,Clarify exception denominator
+REQ143,2026-05-05,Metric definition,Sales,Low,Closed,3,Market Launch Readiness,Document self service metric
+REQ144,2026-04-06,Refresh investigation,Transportation,Medium,Closed,4,Market Launch Readiness,Add failed attempt drilldown
+REQ145,2026-05-21,Access request,Transportation,Low,In progress,2,Delivery Mode Mix,Add market filter to recurring report
+REQ146,2026-04-21,Ad hoc analysis,Operations,Medium,Closed,7,Carrier Cost and SLA Review,Validate cost allocation variance
+REQ147,2026-03-10,Data issue,Finance,Medium,In progress,74,Self Service Logistics Metrics,Investigate refresh delay
+REQ148,2026-03-30,Metric definition,Marketing,Medium,Closed,4,Carrier Cost and SLA Review,Validate cost allocation variance
+REQ149,2026-04-10,Access request,IT,High,Closed,14,Delivery Promise Scorecard,Add market filter to recurring report
+REQ150,2026-03-01,Metric definition,Finance,High,In progress,83,Exception Control Tower,Document self service metric
+REQ151,2026-04-20,Refresh investigation,Transportation,High,In progress,33,Carrier Cost and SLA Review,Investigate refresh delay
+REQ152,2026-03-09,Metric definition,Operations,High,Closed,8,Delivery Mode Mix,Document self service metric
+REQ153,2026-04-12,Ad hoc analysis,IT,Medium,Closed,1,Exception Control Tower,Document self service metric
+REQ154,2026-03-11,Ad hoc analysis,Finance,Medium,In progress,73,Fulfillment Node Health,Add market filter to recurring report
+REQ155,2026-05-06,New visual,Marketing,Medium,Closed,1,Delivery Mode Mix,Add market filter to recurring report
+REQ156,2026-04-23,Ad hoc analysis,Transportation,Low,Closed,7,Self Service Logistics Metrics,Investigate refresh delay
+REQ157,2026-03-27,Refresh investigation,Transportation,High,In progress,57,Market Launch Readiness,Add market filter to recurring report
+REQ158,2026-04-23,Refresh investigation,Finance,Low,Backlog,30,Carrier Cost and SLA Review,Add market filter to recurring report
+REQ159,2026-05-19,Access request,Finance,Critical,In progress,4,Delivery Mode Mix,Add market filter to recurring report
+REQ160,2026-04-11,Access request,Transportation,Medium,In progress,42,Delivery Mode Mix,Clarify exception denominator
+REQ161,2026-04-26,Refresh investigation,Marketing,High,Closed,2,Carrier Cost and SLA Review,Investigate refresh delay
+REQ162,2026-03-28,Metric definition,Finance,High,Closed,4,Delivery Promise Scorecard,Add market filter to recurring report
+REQ163,2026-05-08,Ad hoc analysis,Operations,Medium,Closed,1,Customer Delivery Experience,Add market filter to recurring report
+REQ164,2026-04-11,Metric definition,Operations,Low,In progress,42,Fulfillment Node Health,Add market filter to recurring report
+REQ165,2026-05-04,Metric definition,Operations,Low,In progress,19,Carrier Cost and SLA Review,Investigate refresh delay
+REQ166,2026-05-22,Metric definition,Marketing,Medium,Closed,9,Delivery Promise Scorecard,Add failed attempt drilldown
+REQ167,2026-03-30,Metric definition,Sales,Low,In progress,54,Delivery Mode Mix,Add failed attempt drilldown
+REQ168,2026-04-03,Data issue,Transportation,Medium,In progress,50,Fulfillment Node Health,Add failed attempt drilldown
+REQ169,2026-03-17,Metric definition,Finance,Low,In progress,67,Carrier Cost and SLA Review,Add failed attempt drilldown
+REQ170,2026-03-16,Data issue,Operations,Critical,In progress,68,Delivery Promise Scorecard,Clarify exception denominator
+REQ171,2026-04-15,Refresh investigation,Operations,High,Closed,10,Fulfillment Node Health,Investigate refresh delay
+REQ172,2026-03-28,Metric definition,Operations,Medium,Closed,6,Self Service Logistics Metrics,Clarify exception denominator
+REQ173,2026-03-08,Refresh investigation,IT,High,In progress,76,Market Launch Readiness,Clarify exception denominator
+REQ174,2026-03-31,Ad hoc analysis,Sales,Critical,In progress,53,Self Service Logistics Metrics,Investigate refresh delay
+REQ175,2026-05-20,Refresh investigation,Operations,Medium,Closed,1,Delivery Promise Scorecard,Validate cost allocation variance
+REQ176,2026-05-05,Access request,IT,Medium,Closed,1,Self Service Logistics Metrics,Document self service metric
+REQ177,2026-05-08,Data issue,Sales,Critical,Backlog,15,Market Launch Readiness,Validate cost allocation variance
+REQ178,2026-04-20,Refresh investigation,IT,Low,In progress,33,Self Service Logistics Metrics,Add failed attempt drilldown
+REQ179,2026-03-30,Refresh investigation,IT,Medium,Closed,11,Market Launch Readiness,Clarify exception denominator
+REQ180,2026-04-17,New visual,IT,Low,Closed,7,Fulfillment Node Health,Validate cost allocation variance

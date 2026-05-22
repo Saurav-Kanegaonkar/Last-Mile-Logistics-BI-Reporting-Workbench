@@ -2,14 +2,16 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for last-mile logistics BI reporting and data quality analytics.
+This artifact joins synthetic delivery operating metrics, Power BI style reporting assets, semantic metric definitions, refresh history, data quality checks, and stakeholder requests for a last-mile logistics reporting portfolio.
 
 ## Findings
 
-- The highest-priority delivery performance metric is DEL004 with a priority score of 110.19.
-- The top queue combines 53.4 average risk with 79.6 quality score and $987,559 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- The modeled portfolio covers 2,647,180 deliveries across eight markets and five delivery modes.
+- On time delivery is 93.4% and the exception rate is 4.9%, which makes delivery reliability the main executive KPI.
+- Refresh success is 96.3% and validation pass rate is 94.3%, so reporting trust is measurable instead of anecdotal.
+- The highest priority queue item is Dallas Fort Worth / Two person delivery with a priority score of 116.65.
+- There are 68 open stakeholder requests, including 28 high or critical requests.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which delivery performance metric risks need action, validation, or monitoring.
+Use the priority queue to decide which reporting issues need SQL validation, metric documentation, or dashboard updates before expanding self service BI.

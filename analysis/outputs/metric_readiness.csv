@@ -1,0 +1,11 @@
+metric_id,metric_name,business_definition,business_owner,certification_status,dax_measure,source_dataset,documentation_complete,last_reviewed,readiness_score,review_age_days
+MET007,Definition Coverage,metrics_with_owner_and_logic / active_metrics,Analytics,In review,"DefinitionCoverage = DIVIDE([Numerator], [Denominator])",Delivery Performance Semantic Model,No,2026-02-21,26,91
+MET008,Stakeholder SLA,requests_closed_within_sla / closed_requests,Analytics,In review,"StakeholderSLA = DIVIDE([Numerator], [Denominator])",Exception Events Incremental Refresh,No,2026-04-01,34.2,52
+MET005,Mode Match Rate,orders_matched_to_recommended_mode / total_orders,Transportation,Promoted,"ModeMatchRate = DIVIDE([Numerator], [Denominator])",Delivery Performance Semantic Model,No,2026-03-20,39.1,64
+MET004,Failed Attempt Rate,failed_attempts / total_deliveries,Operations,Promoted,"FailedAttemptRate = DIVIDE([Numerator], [Denominator])",Delivery Performance Semantic Model,Yes,2026-03-31,66.7,53
+MET001,On Time Delivery Rate,delivered_on_time / completed_deliveries,Operations,Certified,"OnTimeDeliveryRate = DIVIDE([Numerator], [Denominator])",Exception Events Incremental Refresh,Yes,2026-02-28,70,84
+MET003,Cost Per Delivery,delivery_cost / total_deliveries,Finance,Certified,"CostPerDelivery = DIVIDE([Numerator], [Denominator])",Exception Events Incremental Refresh,Yes,2026-03-09,70,75
+MET006,Refresh Success Rate,successful_refreshes / attempted_refreshes,IT,Certified,"RefreshSuccessRate = DIVIDE([Numerator], [Denominator])",Exception Events Incremental Refresh,Yes,2026-03-02,70,82
+MET009,Self Service Adoption,self_service_report_views / total_report_views,Analytics,Promoted,"SelfServiceAdoption = DIVIDE([Numerator], [Denominator])",Delivery Performance Semantic Model,Yes,2026-04-19,74.7,34
+MET010,Validation Pass Rate,passed_quality_checks / total_quality_checks,IT,Certified,"ValidationPassRate = DIVIDE([Numerator], [Denominator])",Delivery Performance Semantic Model,Yes,2026-03-29,76.9,55
+MET002,Exception Rate,deliveries_with_exception / total_deliveries,Transportation,Certified,"ExceptionRate = DIVIDE([Numerator], [Denominator])",Exception Events Incremental Refresh,Yes,2026-04-07,80.7,46

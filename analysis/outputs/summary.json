@@ -1,0 +1,28 @@
+{
+  "total_deliveries": 2647180,
+  "on_time_rate": 0.9337,
+  "exception_rate": 0.049,
+  "cost_per_delivery": 15.89,
+  "refresh_success_rate": 0.9627,
+  "validation_pass_rate": 0.9435,
+  "open_stakeholder_requests": 68,
+  "critical_open_requests": 28,
+  "stakeholder_sla_rate": 0.4821,
+  "certified_metric_count": 5,
+  "report_asset_count": 8,
+  "self_service_avg": 0.73,
+  "top_priority": {
+    "market": "Dallas Fort Worth",
+    "region": "South Central",
+    "delivery_mode": "Two person delivery",
+    "total_deliveries": 85082,
+    "on_time_rate": 0.9256,
+    "exception_rate": 0.0592,
+    "failed_attempt_rate": 0.0211,
+    "cost_per_delivery": 18.54,
+    "mode_match_rate": 0.9149,
+    "priority_score": 116.65,
+    "owner": "Transportation",
+    "recommended_action": "Validate metric logic and create drillthrough"
+  }
+}

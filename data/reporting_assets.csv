@@ -1,0 +1,9 @@
+asset_id,report_name,business_owner,certification_status,refresh_cadence,self_service_adoption,open_requests,metric_count,documentation_score
+PBI001,Delivery Promise Scorecard,Operations,Certified,Daily,0.83,14,14,96
+PBI002,Exception Control Tower,Transportation,Certified,Hourly,0.92,13,9,74
+PBI003,Carrier Cost and SLA Review,Finance,Promoted,Daily,0.78,15,9,51
+PBI004,Customer Delivery Experience,Sales,Promoted,Daily,0.68,7,21,58
+PBI005,Market Launch Readiness,Marketing,In review,Weekly,0.51,19,16,57
+PBI006,Self Service Logistics Metrics,IT,In review,Daily,0.57,15,18,43
+PBI007,Fulfillment Node Health,Operations,Certified,Hourly,0.81,5,21,90
+PBI008,Delivery Mode Mix,Transportation,Promoted,Daily,0.74,10,11,61

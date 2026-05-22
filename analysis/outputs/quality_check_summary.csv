@@ -1,0 +1,8 @@
+check_type,check_runs,failed_checks,pass_rate,affected_rows,critical_failures
+Completeness,84,7,0.9167,34796,0
+Documentation,84,7,0.9167,31214,3
+Freshness,84,7,0.9167,39975,1
+Range,168,5,0.9702,32318,2
+Anomaly,84,5,0.9405,21111,0
+Referential,84,4,0.9524,30853,2
+Reconciliation,84,3,0.9643,11598,2

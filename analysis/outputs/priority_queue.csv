@@ -1,26 +1,41 @@
-entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
-DEL004,Delivery performance metric 4,Core,110.19,53.4,79.6,987559
-DEL028,Delivery performance metric 28,Core,92.42,54.3,80.7,736288
-DEL011,Delivery performance metric 11,Strategic,92.07,48.0,80.1,783466
-DEL001,Delivery performance metric 1,Core,91.80,52.4,79.8,739403
-DEL027,Delivery performance metric 27,Growth,91.33,48.9,81.0,768986
-DEL021,Delivery performance metric 21,Watch,89.67,53.8,79.7,697005
-DEL022,Delivery performance metric 22,Strategic,87.35,51.6,80.1,685638
-DEL012,Delivery performance metric 12,Growth,87.12,53.8,79.4,660105
-DEL031,Delivery performance metric 31,Growth,85.55,55.4,80.4,629257
-DEL009,Delivery performance metric 9,Strategic,82.74,52.2,81.1,620308
-DEL002,Delivery performance metric 2,Core,82.39,50.3,80.7,630517
-DEL023,Delivery performance metric 23,Growth,82.01,50.6,80.1,619464
-DEL024,Delivery performance metric 24,Watch,80.50,54.0,81.2,574075
-DEL017,Delivery performance metric 17,Strategic,80.21,50.2,81.4,604236
-DEL034,Delivery performance metric 34,Growth,79.58,50.8,79.6,581755
-DEL015,Delivery performance metric 15,Strategic,78.49,47.6,80.7,598741
-DEL016,Delivery performance metric 16,Growth,76.74,49.6,79.4,551370
-DEL014,Delivery performance metric 14,Growth,76.33,50.5,79.0,536291
-DEL003,Delivery performance metric 3,Watch,75.83,54.5,79.3,495757
-DEL007,Delivery performance metric 7,Core,75.40,51.6,80.7,521498
-DEL008,Delivery performance metric 8,Watch,74.85,53.6,78.7,487288
-DEL018,Delivery performance metric 18,Strategic,74.08,51.9,81.9,505190
-DEL006,Delivery performance metric 6,Strategic,73.79,51.7,78.8,489629
-DEL029,Delivery performance metric 29,Growth,73.22,55.3,80.2,456188
-DEL035,Delivery performance metric 35,Core,72.86,49.1,79.9,503779
+market,region,delivery_mode,total_deliveries,on_time_rate,exception_rate,failed_attempt_rate,cost_per_delivery,mode_match_rate,priority_score,owner,recommended_action
+Dallas Fort Worth,South Central,Two person delivery,85082,0.9256,0.0592,0.0211,18.54,0.9149,116.65,Transportation,Validate metric logic and create drillthrough
+Charlotte,Southeast,Two person delivery,75490,0.9262,0.0575,0.0222,18.38,0.9172,113.61,Transportation,Validate metric logic and create drillthrough
+Central Florida,Southeast,Two person delivery,87045,0.9272,0.0585,0.02,18.37,0.9182,113.45,Transportation,Validate metric logic and create drillthrough
+Atlanta Metro,Southeast,Two person delivery,82160,0.9278,0.0568,0.0214,18.32,0.9139,112.55,Transportation,Validate metric logic and create drillthrough
+Phoenix,West,Two person delivery,72970,0.9265,0.0586,0.0214,18.3,0.9162,112.49,Transportation,Validate metric logic and create drillthrough
+Chicago Metro,Midwest,Two person delivery,80739,0.9288,0.0568,0.0201,18.24,0.9168,110.23,Transportation,Validate metric logic and create drillthrough
+Denver,Mountain,Two person delivery,69310,0.9284,0.0565,0.0211,18.23,0.9187,109.35,Transportation,Validate metric logic and create drillthrough
+Seattle,West,Two person delivery,66116,0.9268,0.0585,0.0207,18.1,0.9139,109.29,Transportation,Validate metric logic and create drillthrough
+Central Florida,Southeast,Same day courier,84379,0.9267,0.0575,0.0205,17.86,0.9159,108.94,Transportation,Validate metric logic and create drillthrough
+Dallas Fort Worth,South Central,Same day courier,84795,0.9291,0.0563,0.0198,17.8,0.9163,106.34,Transportation,Validate metric logic and create drillthrough
+Seattle,West,Same day courier,65532,0.9249,0.0589,0.0192,17.64,0.9177,105.24,Transportation,Validate metric logic and create drillthrough
+Denver,Mountain,Same day courier,66523,0.9282,0.0555,0.0205,17.72,0.9186,103.89,Transportation,Validate metric logic and create drillthrough
+Atlanta Metro,Southeast,Same day courier,77911,0.9292,0.0557,0.0205,17.53,0.9171,103.23,Transportation,Validate metric logic and create drillthrough
+Chicago Metro,Midwest,Same day courier,76151,0.9304,0.0544,0.0191,17.66,0.9127,102.48,Transportation,Validate metric logic and create drillthrough
+Phoenix,West,Same day courier,70039,0.9302,0.0541,0.0187,17.75,0.9167,102.14,Transportation,Validate metric logic and create drillthrough
+Charlotte,Southeast,Same day courier,71551,0.9299,0.0561,0.02,17.49,0.9176,101.71,Transportation,Validate metric logic and create drillthrough
+Chicago Metro,Midwest,Parcel overflow,69361,0.9326,0.0499,0.0177,16.21,0.9186,85.15,Operations,Validate metric logic and create drillthrough
+Phoenix,West,Parcel overflow,64040,0.9343,0.0492,0.018,16.19,0.9208,83.36,Operations,Validate metric logic and create drillthrough
+Atlanta Metro,Southeast,Parcel overflow,72306,0.9334,0.0497,0.0168,16.08,0.9232,83.17,Operations,Validate metric logic and create drillthrough
+Central Florida,Southeast,Parcel overflow,76586,0.9328,0.0507,0.0174,15.82,0.9176,82.49,Operations,Validate metric logic and create drillthrough
+Dallas Fort Worth,South Central,Parcel overflow,74289,0.9327,0.0502,0.0181,15.83,0.924,82.41,Operations,Validate metric logic and create drillthrough
+Charlotte,Southeast,Parcel overflow,64804,0.9336,0.0497,0.018,15.8,0.9209,80.56,Operations,Validate metric logic and create drillthrough
+Seattle,West,Parcel overflow,58574,0.9344,0.0478,0.0172,16.03,0.9209,80.31,Operations,Validate metric logic and create drillthrough
+Denver,Mountain,Parcel overflow,62099,0.9344,0.0483,0.017,15.81,0.9191,78.95,Operations,Validate metric logic and create drillthrough
+Central Florida,Southeast,Scheduled appointment,64567,0.9387,0.0401,0.0143,13.28,0.9271,56.46,Operations,Validate metric logic and create drillthrough
+Atlanta Metro,Southeast,Scheduled appointment,62478,0.9395,0.0408,0.0142,13.58,0.9259,56.15,Operations,Validate metric logic and create drillthrough
+Chicago Metro,Midwest,Scheduled appointment,59466,0.94,0.0401,0.0132,13.64,0.9262,54.82,Operations,Validate metric logic and create drillthrough
+Dallas Fort Worth,South Central,Scheduled appointment,63739,0.9415,0.0378,0.0139,13.2,0.9242,54.05,Operations,Validate metric logic and create drillthrough
+Charlotte,Southeast,Scheduled appointment,54615,0.9417,0.0377,0.0137,13.61,0.9209,53.22,Operations,Validate metric logic and create drillthrough
+Dallas Fort Worth,South Central,Fleet transfer,57645,0.9411,0.0372,0.0129,12.42,0.9203,53.17,Operations,Validate metric logic and create drillthrough
+Phoenix,West,Scheduled appointment,55593,0.942,0.0367,0.0139,13.29,0.9243,52.77,Operations,Validate metric logic and create drillthrough
+Chicago Metro,Midwest,Fleet transfer,56175,0.9424,0.0379,0.0134,12.29,0.9242,52.74,Operations,Validate metric logic and create drillthrough
+Seattle,West,Scheduled appointment,49593,0.9412,0.0382,0.0123,13.47,0.9211,52.45,Operations,Validate metric logic and create drillthrough
+Denver,Mountain,Scheduled appointment,51614,0.9422,0.0379,0.0134,13.57,0.9272,52.41,Operations,Validate metric logic and create drillthrough
+Central Florida,Southeast,Fleet transfer,61463,0.9421,0.0363,0.0127,12.33,0.924,52.36,Operations,Validate metric logic and create drillthrough
+Phoenix,West,Fleet transfer,49350,0.9412,0.0366,0.0135,12.31,0.9247,52.29,Operations,Validate metric logic and create drillthrough
+Atlanta Metro,Southeast,Fleet transfer,56478,0.9437,0.0369,0.0132,12.6,0.9242,51.69,Operations,Validate metric logic and create drillthrough
+Seattle,West,Fleet transfer,46995,0.9435,0.0364,0.0131,12.42,0.9243,50.76,Operations,Validate metric logic and create drillthrough
+Denver,Mountain,Fleet transfer,48202,0.944,0.0373,0.0123,12.44,0.9242,50.55,Operations,Validate metric logic and create drillthrough
+Charlotte,Southeast,Fleet transfer,51355,0.9438,0.0352,0.013,12.42,0.9264,50.44,Operations,Validate metric logic and create drillthrough

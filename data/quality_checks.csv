@@ -1,0 +1,673 @@
+check_date,check_id,check_name,check_type,status,severity,affected_rows,owner
+2026-03-01,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-01,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-03-01,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-01,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-01,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-01,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-01,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-01,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-03-02,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-02,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-02,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-02,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-02,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-03-02,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-02,Q007,Market and mode keys match semantic model,Referential,Fail,Critical,8060,IT
+2026-03-02,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-03,Q001,On time rate between 0 and 100 percent,Range,Fail,Medium,7012,Operations
+2026-03-03,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-03,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-03,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-03,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-03,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,5270,Operations
+2026-03-03,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-03,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-04,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-03-04,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-04,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-04,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-04,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-04,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,4139,IT
+2026-03-04,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-04,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-05,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-05,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-03-05,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-05,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-05,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-05,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-05,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-05,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-06,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-06,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-06,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-06,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-06,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-06,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-06,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-06,Q008,Daily delivery volume variance inside control band,Anomaly,Fail,Medium,6605,Analytics
+2026-03-07,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-07,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-07,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-07,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-07,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-07,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-07,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-07,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-08,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-08,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-08,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-08,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-08,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-03-08,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-08,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-08,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-03-09,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-09,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-09,Q003,Exception category required when exception flag is true,Completeness,Fail,High,8907,Transportation
+2026-03-09,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-09,Q005,Metric owner and business definition populated,Documentation,Fail,Medium,1081,Transportation
+2026-03-09,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-09,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-09,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-10,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-10,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-10,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-03-10,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-03-10,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-03-10,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-10,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-10,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-03-11,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-11,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-03-11,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-11,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-11,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-11,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-11,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-11,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-12,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-12,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-12,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-03-12,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-12,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-12,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-12,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-12,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-03-13,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-13,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-13,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-13,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-03-13,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-13,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-13,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-13,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-14,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-14,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-14,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-14,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-14,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-14,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-14,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-14,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-15,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-03-15,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-15,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-15,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-15,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-15,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-03-15,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-15,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-16,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-03-16,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-16,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-16,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-16,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-16,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-03-16,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-16,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-17,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-03-17,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-17,Q003,Exception category required when exception flag is true,Completeness,Fail,Medium,5757,Analytics
+2026-03-17,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-17,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-17,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-17,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-17,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-03-18,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-18,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-18,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-18,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-03-18,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-18,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-18,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-18,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-19,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-03-19,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-03-19,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-03-19,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-03-19,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-19,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-19,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-19,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-20,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-20,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-20,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-20,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-20,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-20,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-20,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-20,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-03-21,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-21,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-21,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-03-21,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-21,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-03-21,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-21,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-21,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-22,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-22,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-22,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-22,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-03-22,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-22,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-22,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-22,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-03-23,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-23,Q002,Completed deliveries not below on time deliveries,Reconciliation,Fail,Critical,7746,Operations
+2026-03-23,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-23,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-23,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-23,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-03-23,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-23,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-24,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-24,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-03-24,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-03-24,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-24,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-24,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-24,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-03-24,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-03-25,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-25,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-03-25,Q003,Exception category required when exception flag is true,Completeness,Fail,High,6307,Operations
+2026-03-25,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-25,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-25,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-03-25,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-03-25,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-03-26,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-26,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-26,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-03-26,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-26,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-26,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-03-26,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-03-26,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-27,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-27,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-03-27,Q003,Exception category required when exception flag is true,Completeness,Fail,High,6662,Operations
+2026-03-27,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-27,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-03-27,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-27,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-27,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-28,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-28,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-03-28,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-28,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-28,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-03-28,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-03-28,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-28,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-29,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-03-29,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-29,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-29,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-03-29,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-29,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-29,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-29,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-03-30,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-03-30,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-30,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-03-30,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-03-30,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-03-30,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-03-30,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-30,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-03-31,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-03-31,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-03-31,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-03-31,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-03-31,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-03-31,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-03-31,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-03-31,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-01,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-01,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-01,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-01,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-01,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-01,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-01,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-01,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-02,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-02,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-02,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-02,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-02,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-02,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-04-02,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-02,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-03,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-03,Q002,Completed deliveries not below on time deliveries,Reconciliation,Fail,Critical,141,Operations
+2026-04-03,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-04-03,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-03,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-03,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-03,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-03,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-04,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-04,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-04,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-04,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-04,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-04,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-04,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-04,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-05,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-05,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-05,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-05,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-05,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-05,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-05,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-05,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-06,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-06,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-06,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-04-06,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-06,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-06,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-06,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-06,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-07,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-07,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-04-07,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-07,Q004,Cost per delivery is positive,Range,Fail,Critical,8399,Transportation
+2026-04-07,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-07,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-07,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-04-07,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-08,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-08,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-08,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-08,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-08,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-08,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-08,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-04-08,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-04-09,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-09,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-09,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-09,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-09,Q005,Metric owner and business definition populated,Documentation,Fail,Critical,8449,Operations
+2026-04-09,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-09,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-09,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-10,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-10,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-10,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-10,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-10,Q005,Metric owner and business definition populated,Documentation,Fail,High,9294,Analytics
+2026-04-10,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-10,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-10,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-11,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-11,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-11,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-11,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-11,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-11,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-11,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-04-11,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-12,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-12,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-12,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-12,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-12,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-12,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-12,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-12,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-13,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-13,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-13,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-13,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-13,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-13,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-04-13,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-13,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-14,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-14,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-14,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-14,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-14,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-14,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-14,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-04-14,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-15,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-15,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-15,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-15,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-15,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-15,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-15,Q007,Market and mode keys match semantic model,Referential,Fail,High,7042,Analytics
+2026-04-15,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-16,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-16,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-16,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-16,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-16,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-16,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-16,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-04-16,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-17,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-17,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-17,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-17,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-17,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-17,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-04-17,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-17,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-18,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-18,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-18,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-18,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-18,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-18,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,7862,Operations
+2026-04-18,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-04-18,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-04-19,Q001,On time rate between 0 and 100 percent,Range,Fail,Medium,5895,Analytics
+2026-04-19,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-04-19,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-19,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-19,Q005,Metric owner and business definition populated,Documentation,Fail,Critical,3392,Analytics
+2026-04-19,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,6605,IT
+2026-04-19,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-04-19,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-20,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-20,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-20,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-04-20,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-20,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-20,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-20,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-20,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-21,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-21,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-04-21,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-04-21,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-21,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-21,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-21,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-21,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-04-22,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-22,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-22,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-22,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-22,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-22,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-22,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-22,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-23,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-23,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-23,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-23,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-04-23,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-23,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,6468,IT
+2026-04-23,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-23,Q008,Daily delivery volume variance inside control band,Anomaly,Fail,High,2235,Transportation
+2026-04-24,Q001,On time rate between 0 and 100 percent,Range,Fail,Critical,5522,Transportation
+2026-04-24,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-24,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-24,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-24,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-24,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-24,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-04-24,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-25,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-25,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-25,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-04-25,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-04-25,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-25,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-25,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-04-25,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-26,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-04-26,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-04-26,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-26,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-26,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-26,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-26,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-26,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-27,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-27,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-27,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-04-27,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-27,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-04-27,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-04-27,Q007,Market and mode keys match semantic model,Referential,Fail,High,7595,Analytics
+2026-04-27,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-04-28,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-04-28,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-28,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-04-28,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-28,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-04-28,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-04-28,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-04-28,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-29,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-04-29,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-04-29,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-04-29,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-04-29,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-04-29,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-29,Q007,Market and mode keys match semantic model,Referential,Fail,Critical,8156,Transportation
+2026-04-29,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-04-30,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-04-30,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-04-30,Q003,Exception category required when exception flag is true,Completeness,Fail,Medium,3113,Operations
+2026-04-30,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-04-30,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-04-30,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-04-30,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-04-30,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-01,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-01,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-01,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-01,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-05-01,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-01,Q006,Dataset refresh completed before report publish,Freshness,Fail,Critical,9471,IT
+2026-05-01,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-01,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-05-02,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-02,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-05-02,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-05-02,Q004,Cost per delivery is positive,Range,Fail,Medium,5490,Operations
+2026-05-02,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-02,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-02,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-02,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-05-03,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-03,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-03,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-05-03,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-05-03,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-05-03,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-05-03,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-05-03,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-04,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-04,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-04,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-04,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-04,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-05-04,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-04,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-04,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-05-05,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-05,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-05,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-05-05,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-05-05,Q005,Metric owner and business definition populated,Documentation,Fail,Critical,444,IT
+2026-05-05,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-05-05,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-05,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-05-06,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-06,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-06,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-06,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-05-06,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-06,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-06,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-06,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-05-07,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-05-07,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-07,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-05-07,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-05-07,Q005,Metric owner and business definition populated,Documentation,Fail,High,2159,Operations
+2026-05-07,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-05-07,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-07,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-05-08,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-05-08,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-08,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-08,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-08,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-08,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-08,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,IT
+2026-05-08,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-05-09,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-05-09,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-09,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-05-09,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-09,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-09,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-09,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-09,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-05-10,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-05-10,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-10,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-10,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-05-10,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-10,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-05-10,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-05-10,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-11,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-05-11,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-11,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-05-11,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-11,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-11,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-11,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-11,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-12,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-12,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-05-12,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-12,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-12,Q005,Metric owner and business definition populated,Documentation,Fail,High,6395,Operations
+2026-05-12,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-12,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-12,Q008,Daily delivery volume variance inside control band,Anomaly,Fail,High,8668,Operations
+2026-05-13,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-13,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-05-13,Q003,Exception category required when exception flag is true,Completeness,Fail,Medium,393,Analytics
+2026-05-13,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-05-13,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-13,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-13,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-13,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-05-14,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-14,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-14,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-05-14,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-14,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-14,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-14,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-05-14,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-15,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-05-15,Q002,Completed deliveries not below on time deliveries,Reconciliation,Fail,Medium,3711,IT
+2026-05-15,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-15,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-15,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-15,Q006,Dataset refresh completed before report publish,Freshness,Fail,High,160,Operations
+2026-05-15,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-15,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-05-16,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-16,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Transportation
+2026-05-16,Q003,Exception category required when exception flag is true,Completeness,Fail,Medium,3657,Analytics
+2026-05-16,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-05-16,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-05-16,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Analytics
+2026-05-16,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-16,Q008,Daily delivery volume variance inside control band,Anomaly,Fail,Medium,374,Transportation
+2026-05-17,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-17,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-17,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-17,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-05-17,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-17,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Operations
+2026-05-17,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-17,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Transportation
+2026-05-18,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-18,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-05-18,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-05-18,Q004,Cost per delivery is positive,Range,Pass,Info,0,Analytics
+2026-05-18,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Analytics
+2026-05-18,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-18,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-18,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Analytics
+2026-05-19,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,IT
+2026-05-19,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-19,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Operations
+2026-05-19,Q004,Cost per delivery is positive,Range,Pass,Info,0,IT
+2026-05-19,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-19,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-19,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Transportation
+2026-05-19,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-20,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Operations
+2026-05-20,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-20,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-05-20,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-05-20,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Transportation
+2026-05-20,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-20,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-20,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,Operations
+2026-05-21,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-05-21,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,IT
+2026-05-21,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Transportation
+2026-05-21,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-21,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-21,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-21,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Analytics
+2026-05-21,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
+2026-05-22,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Transportation
+2026-05-22,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Analytics
+2026-05-22,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,Analytics
+2026-05-22,Q004,Cost per delivery is positive,Range,Pass,Info,0,Transportation
+2026-05-22,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,IT
+2026-05-22,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,Transportation
+2026-05-22,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-22,Q008,Daily delivery volume variance inside control band,Anomaly,Fail,Medium,3229,Analytics
+2026-05-23,Q001,On time rate between 0 and 100 percent,Range,Pass,Info,0,Analytics
+2026-05-23,Q002,Completed deliveries not below on time deliveries,Reconciliation,Pass,Info,0,Operations
+2026-05-23,Q003,Exception category required when exception flag is true,Completeness,Pass,Info,0,IT
+2026-05-23,Q004,Cost per delivery is positive,Range,Pass,Info,0,Operations
+2026-05-23,Q005,Metric owner and business definition populated,Documentation,Pass,Info,0,Operations
+2026-05-23,Q006,Dataset refresh completed before report publish,Freshness,Pass,Info,0,IT
+2026-05-23,Q007,Market and mode keys match semantic model,Referential,Pass,Info,0,Operations
+2026-05-23,Q008,Daily delivery volume variance inside control band,Anomaly,Pass,Info,0,IT
